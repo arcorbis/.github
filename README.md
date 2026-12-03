@@ -9,9 +9,17 @@ Shared files of the arcorbis organization. `brand/` holds the logos.
 | Mark with name, light and dark background | `brand/org/org-lockup.svg`, `org-lockup-dark.svg` |
 | One colour mark | `brand/org/org-mark-mono.svg` |
 | Small sizes | `brand/org/org-favicon.svg` |
-| App `arcorbis-org` | `brand/apps/app-project-poulpe.png` |
+| App `arcorbis-org` | `brand/apps/app-org-planete.png` |
 | App `arcorbis-release-please` | `brand/apps/app-release-manchot.png` |
 | App `homelab-action-runners` | `brand/apps/app-runners-lievre.png` |
+
+The app logos have a transparent background. GitHub fills it with the badge background colour of each App:
+
+| App | Badge background colour |
+|---|---|
+| `arcorbis-org` | `#14233D` |
+| `arcorbis-release-please` | `#4B2BD6` |
+| `homelab-action-runners` | `#FF6B1A` |
 
 Colours: navy `#0B1426`, white `#FFFFFF`, gold from `#E9C77B` to `#B98A3C`.
 
