@@ -1,6 +1,6 @@
 # Arcorbis
 
-Shared files of the arcorbis organization. `brand/` holds the logos.
+Shared files of the arcorbis organization. `profile/README.md` is the organization profile. `brand/` holds the logos.
 
 | Used for | File |
 |---|---|
