@@ -3,7 +3,7 @@
   <img alt="arcorbis" src="https://raw.githubusercontent.com/arcorbis/.github/main/brand/org/org-lockup.svg" height="64">
 </picture>
 
-arcorbis is a personal project, and this organization holds all of it: the budget application, the infrastructure that builds and runs it, and the tooling shared by every repository. Each repository's own README holds its details.
+arcorbis is a personal project. This organization holds all components: applications, the infrastructure, and the tooling shared by every repository.
 
 ## Repositories
 
