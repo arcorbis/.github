@@ -1,0 +1,56 @@
+name: Milestone
+description: A slice of an epic, closed by an acceptance test.
+title: "<Epic> Mn — <goal>"
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The title is `<Epic> Mn — <goal>`, with the epic's prefix (`<Name> #<epic issue>`) for a new epic. Give the GitHub milestone the same title, make this issue a sub-issue of the epic, add the type label, and set Status and Size on the project. Steps are created after this issue and added to the table.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: The slice delivered, in two lines at most.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance test
+      description: The inputs and the results expected, as literals. For configuration, the check; for documentation, the link check.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: The closing test step comes last. It runs the acceptance test through every step and, when the milestone reads an outside service, the read-only probe the owner runs, its report pasted on the issue.
+      value: |
+        | Step | Issue | Commit |
+        |---|---|---|
+        | 1 | #n | `type(scope): subject` |
+        | Test | #n | `test(scope): check the milestone end to end` |
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] Acceptance test green.
+        - [ ] Every step closed, the closing test step included.
+        - [ ] The gate of the repository green.
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: Design
+      description: Data layout, decisions and background. Folded on the issue.
+      value: |
+        <details><summary>Context for an agent</summary>
+
+        Design, decisions already taken, restated by their meaning and attributed to the owner, findings, links.
+
+        </details>

@@ -1,0 +1,35 @@
+name: Bug
+description: A wrong result, a defect, or a broken page or service.
+title: "fix(scope): subject"
+labels: ["bug"]
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The title is the commit title of the fix: `fix(scope): subject`. When the bug belongs to a milestone, give it the milestone and its parent milestone issue. Set Status and Size on the project.
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: The result seen and the result expected, as literals.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to see it
+      description: The steps, on scratch data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Where it probably lives
+      description: Files, symbols or pages, when known.

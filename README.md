@@ -25,3 +25,15 @@ The app logos have a transparent background. GitHub fills it with the badge back
 Colours: navy `#0B1426`, white `#FFFFFF`, gold from `#E9C77B` to `#B98A3C`.
 
 The organization SVG files are generated: run `python3 make.py` in `brand/org/`. The app and agent SVG files are edited by hand.
+
+## Issue forms and pull request template
+
+`.github/` holds the default issue forms and pull request template of every repository of the organization. A repository with its own `.github/ISSUE_TEMPLATE/` folder or pull request template uses its own instead.
+
+| File | Kind | Issue type |
+|---|---|---|
+| `.github/ISSUE_TEMPLATE/epic.yml` | Epic | Feature |
+| `.github/ISSUE_TEMPLATE/milestone.yml` | Milestone | Task |
+| `.github/ISSUE_TEMPLATE/step.yml` | Step | Task, Feature for a `feat` title, Bug for a `fix` title |
+| `.github/ISSUE_TEMPLATE/bug.yml` | Bug | Bug |
+| `.github/pull_request_template.md` | Pull request | none |

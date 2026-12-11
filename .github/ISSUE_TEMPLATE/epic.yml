@@ -1,0 +1,83 @@
+name: Epic
+description: An outcome delivered by several milestones.
+title: "<Name>: <outcome>"
+labels: ["epic"]
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Create in this order: the epic, its milestone issues as sub-issues with their GitHub milestones, then the steps. Add the type label to the epic and put it on the project with Status In progress once its first step is taken. The milestone titles start with `<Name> #<this issue>`, for example `Docs #591 M0 — Rules, templates and skills`.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: The outcome in two lines at most.
+    validations:
+      required: true
+  - type: textarea
+    id: value
+    attributes:
+      label: Value
+      description: What a person or the project gains, one line each.
+      value: |
+        -
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: The epics, services or decisions this epic waits on; "None known" when there is none.
+    validations:
+      required: true
+  - type: textarea
+    id: wsjf
+    attributes:
+      label: WSJF
+      description: Each component scored 1, 2, 3 or 5 with the reason for the score. Score = (business value + time criticality + risk reduction or opportunity) ÷ job size, to two decimals.
+      value: |
+        | Component | Score | Reason |
+        |---|---|---|
+        | Business value |  | what is gained, with the figure or the assumption behind it |
+        | Time criticality |  | the date that matters, or none known |
+        | Risk reduction or opportunity |  | the risk that falls, or what opens |
+        | Job size |  | steps and person-days |
+        | **WSJF** |  | (value + criticality + risk) ÷ size |
+    validations:
+      required: true
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Decisions
+      description: One row per decision, restated by its meaning and attributed to the owner with the date.
+      value: |
+        | Decision (owner, YYYY-MM-DD) | Value |
+        |---|---|
+        | Structure | This epic; milestone prefix `<Name> #<this issue>` |
+        |  | the decision in one sentence, as the owner meant it |
+    validations:
+      required: true
+  - type: textarea
+    id: milestones
+    attributes:
+      label: Milestones
+      description: M0 onward. The last milestone is the end-to-end verification, except in a documentation-only epic, where the closing step of M0 or of the last milestone is the link check.
+      value: |
+        | Milestone | Goal |
+        |---|---|
+        | M0 |  |
+        | Mn | End-to-end verification |
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Background for an agent with no other context. Folded on the issue.
+      value: |
+        <details><summary>Context for an agent</summary>
+
+        Why the epic exists, what exists today, constraints, links.
+
+        </details>
