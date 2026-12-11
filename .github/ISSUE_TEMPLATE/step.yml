@@ -1,0 +1,71 @@
+name: Step
+description: One change, one pull request.
+title: "type(scope): subject"
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The title is the commit title, `type(scope): subject`. Set the issue type to Feature for a `feat` title and Bug for a `fix` title. Add the type label, the milestone and the parent milestone issue, then set Status and Size on the project. A step of size XL is split first.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: One or two lines.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      value: |
+        | Where | Change |
+        |---|---|
+        | `path` or `symbol` |  |
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Tests written first
+      description: Inputs and expected results as literals. In a repository of kind `config`, the check that shows the change works.
+      value: |
+        | Case | Input | Expected |
+        |---|---|---|
+        |  |  |  |
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] The design comment of this issue has the owner's yes.
+        - [ ] Tests red, then green; each tried by mutation. In a repository of kind `config`, the check green.
+        - [ ] The gate of the repository green.
+        - [ ] Pull request into the development branch: title equal to this issue's, type label, this step's milestone, `Closes #<this issue>`. In a repository without pull requests, a commit on `develop`.
+    validations:
+      required: true
+  - type: input
+    id: depends
+    attributes:
+      label: Depends on
+      description: Issue numbers, or none.
+      placeholder: "#n, or none"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Folded on the issue.
+      value: |
+        <details><summary>Context for an agent</summary>
+
+        Read first: the epic, the milestone issue, the files and symbols named in Scope.
+
+        Decisions already taken, not to be reopened: each decision restated by its meaning, attributed to the owner, and where it is recorded.
+
+        Pitfalls: what looks right and is wrong.
+
+        </details>
